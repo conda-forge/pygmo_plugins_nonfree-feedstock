@@ -1,4 +1,4 @@
-{% set version = "0.27" %}
+{% set version = "0.28" %}
 
 package:
   name: pygmo_plugins_nonfree
@@ -6,12 +6,12 @@ package:
 
 source:
   url: https://github.com/esa/pagmo_plugins_nonfree/archive/v{{ version }}.tar.gz
-  sha256: 60a932525addb87d51cc86ffe18e48c3f3555079c955a319940ce3cb2dac6166
+  sha256: 21fee311f832b5ef40a592d684713171b625270948c4572efe47d5f125b8542e
   patches:
     - boost-system-optional-v027-clean.patch
 
 build:
-  number: 4
+  number: 0
   ignore_run_exports:
     # pagmo-devel will automatically
     # put nlopt and ipopt as run dependencies,
