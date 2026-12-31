@@ -7,8 +7,6 @@ package:
 source:
   url: https://github.com/esa/pagmo_plugins_nonfree/archive/v{{ version }}.tar.gz
   sha256: 21fee311f832b5ef40a592d684713171b625270948c4572efe47d5f125b8542e
-  patches:
-    - boost-system-optional-v027-clean.patch
 
 build:
   number: 0
